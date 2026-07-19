@@ -1,0 +1,13 @@
+{
+  "add": {
+    "name": "Playwright Widget",
+    "sku": "PW-001",
+    "category": "Test",
+    "price": "25",
+    "quantity": "10",
+    "reorder_level": "5"
+  },
+  "search": {
+    "term": "Playwright"
+  }
+}
